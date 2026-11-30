@@ -45,14 +45,13 @@ The demo store is password-protected. Open either link, enter the password, and 
 ## Tech Stack
 
 - Shopify Liquid (theme development)
-- Figma Make (design prototype)
-- Antigravity (AI-assisted development through prompts)
+- Figma (design prototype)
 - Shopify Markets and Translate & Adapt (multilingual setup)
 
 ## Workflow
 
-1. Prototyped the storefront design in Figma Make
-2. Turned the design into theme sections using Antigravity prompts, then refined the Liquid code by hand
+1. Prototyped the storefront design in Figma 
+2. Turned the design into theme sections and refined the Liquid code by hand
 3. Configured products, collections and store settings in Shopify
 4. Set up English and Arabic through Markets and tested the RTL layout
 
