@@ -26,9 +26,7 @@ The demo store is password-protected. Open either link, enter the password, and 
 |---|---|
 | ![Product](screenshots/05-product.png) | ![Mobile](screenshots/06-mobile.png) |
 
-| Arabic / RTL |
-|---|
-| ![Arabic](screenshots/07-arabic.png) |
+
 
 ## Project Overview
 
